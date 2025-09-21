@@ -1,28 +1,32 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import { Icon } from '@rneui/base';
+import React, { JSX } from 'react';
+import { Image, StatusBar, StyleSheet, Text, TextInput, useColorScheme, View } from 'react-native';
+import Loginscreen from './pages/layout/Loginscreen';
+import Signup from './pages/layout/Signup';
+import { NavigationContainer } from '@react-navigation/native';
+import Appnavigation from './pages/navigation/Appnavigation';
+import 'react-native-gesture-handler';
 
-function App() {
-  const isDarkMode = useColorScheme() === 'dark';
 
+
+function App(): JSX.Element {
   return (
-    <View style={styles.container}>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <NewAppScreen templateFileName="App.tsx" />
+    <View style={sty.container}>
+  <Appnavigation/>
+       
+        {/* <Loginscreen />
+        <Signup /> */}
+      {/* <Appnavigation /> */}
+      {/* <Loginscreen/> */}
+      {/* <Signup/> */}
     </View>
   );
 }
-
-const styles = StyleSheet.create({
+const sty = StyleSheet.create({
   container: {
     flex: 1,
+    backgroundColor: 'white',
   },
 });
-
 export default App;
